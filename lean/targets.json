@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235813-B341-NearDiagonalRamseyRatioConvergesAboveOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "13910656a8ead379a2936e49df61fa66b6df4b2e1862a83616aee1b3df256545",
+      "source": {
+        "revision": "d837066038d75499436c890e711fa2d396b5b531",
+        "path": "README.md",
+        "sha256": "266f45d6c7a1dc2306252056361b95c0183edf2aa857df6a517a256b783c4ea6",
+        "authors": [
+          "Paul Erdős",
+          "Vera T. Sós"
+        ],
+        "locator": "Erdős Problems 1030, the main question transcribed from printed page 339 of the cited paper.",
+        "prior_credit": "Erdős Problems credits Paul Erdős and Vera T. Sós with the limit question. Burr, Erdős, Faudree and Schelp proved a linear lower bound for the additive gap between the two Ramsey numbers in 1989."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real number $L>1$ such that\n\n$$\n\\lim_{k\\to\\infty}\\frac{R(k+1,k)}{R(k,k)}=L.\n$$",
+          "title": "Does the near-diagonal to diagonal Ramsey number ratio converge to a limit greater than one?",
+          "value": "The formal statement asks whether raising just one clique size by one gives a limiting multiplicative increase. It fixes the two-colour Ramsey numbers, real convergence and the strict threshold of one."
+        },
+        "zh": {
+          "statement": "是否存在实数 $L>1$，使得下式成立？\n\n$$\n\\lim_{k\\to\\infty}\\frac{R(k+1,k)}{R(k,k)}=L\n$$",
+          "title": "近对角拉姆齐数与对角拉姆齐数之比是否收敛到大于一的极限？",
+          "value": "这个命题考察只把一种颜色所需的团增大一阶时，拉姆齐数的倍数变化能否趋于一个大于一的实数。形式化明确了所用的双色拉姆齐数、实数收敛和严格下界。"
+        }
+      }
+    }
+  }
 }
